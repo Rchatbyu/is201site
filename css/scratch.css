@@ -1,0 +1,116 @@
+/* Scratch page custom stylesheet (no Bootstrap) */
+
+/* 1) Overall body style, including background color and font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6; /* subtle light gray background */
+    color: #222222;           /* dark text for readability */
+}
+
+/* 2) Wrapper to center the content */
+.content-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* 3) Header styling (div #1) */
+.page-header {
+    border-bottom: 2px solid #dddddd;
+    margin-bottom: 1.5rem;
+}
+
+.page-header h1 {
+    margin-bottom: 0.25rem;
+    color: #1f2933; /* navy-ish */
+}
+
+.tagline {
+    margin-top: 0;
+    color: #52606d;
+}
+
+/* Top navigation links */
+.top-nav {
+    margin-top: 0.75rem;
+}
+
+.top-nav a {
+    margin-right: 0.75rem;
+    text-decoration: none;
+    color: #0b7285;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+/* 4) Content sections (div #2) */
+.content-section {
+    margin-bottom: 2rem;
+}
+
+/* Box class for highlighted sections */
+.box {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Highlighted text style (font color requirement) */
+.highlight {
+    color: #0f766e;
+    font-weight: 600;
+}
+
+/* Image box (div #3) */
+.image-box {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Video responsive wrapper */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Footer */
+.page-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #dddddd;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.page-footer a {
+    color: #0b7285;
+    text-decoration: none;
+}
+
+.page-footer a:hover {
+    text-decoration: underline;
+}
